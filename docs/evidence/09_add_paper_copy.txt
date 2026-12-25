@@ -1,0 +1,5 @@
+[add_paper] File       : 1706.03762_Attention_Is_All_You_Need.pdf
+[add_paper] Topic      : NLP (score=0.5617)
+[add_paper] Action     : COPIED
+[add_paper] Destination: D:\local-multimodal-ai-agent\data\single_test\NLP\1706.03762_Attention_Is_All_You_Need.pdf
+[add_paper] All scores : NLP=0.5617, Multimodal=0.3848, Generative=0.2859, CV=0.2649, RL=0.2126, Embodied=0.1628

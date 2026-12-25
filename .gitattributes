@@ -1,0 +1,6 @@
+﻿# Keep binary deliverables byte-exact across platforms and out of text diffs.
+*.pdf binary
+*.png binary
+*.docx binary
+*.xlsx binary
+*.jpg binary

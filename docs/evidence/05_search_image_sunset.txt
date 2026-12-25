@@ -1,0 +1,12 @@
+[search_image] Query: 'sunset by the sea' (top 5 result(s))
+
+1. 000000000520.jpg  [score=0.2309]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000520.jpg
+2. 000000000400.jpg  [score=0.2027]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000400.jpg
+3. 000000000404.jpg  [score=0.2005]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000404.jpg
+4. 000000000529.jpg  [score=0.1864]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000529.jpg
+5. 000000000322.jpg  [score=0.1847]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000322.jpg

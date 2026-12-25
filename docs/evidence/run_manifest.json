@@ -1,0 +1,77 @@
+{
+  "captured_local": "2026-12-25 08:30:50 +0800",
+  "python": "3.11.18",
+  "model_backend": "SentenceTransformers all-MiniLM-L6-v2 + CLIP clip-ViT-B-32 + ChromaDB",
+  "runs": [
+    {
+      "name": "03_search_paper_transformer",
+      "command": "python main.py search_paper \"What is the core architecture of Transformer?\" --top-k 5",
+      "exit_code": 0,
+      "seconds": 9.3,
+      "stdout_lines": 22
+    },
+    {
+      "name": "04_search_paper_files_only",
+      "command": "python main.py search_paper \"object detection\" --top-k 5 --files-only",
+      "exit_code": 0,
+      "seconds": 9.3,
+      "stdout_lines": 5
+    },
+    {
+      "name": "05_search_image_sunset",
+      "command": "python main.py search_image \"sunset by the sea\" --top-k 5",
+      "exit_code": 0,
+      "seconds": 9.72,
+      "stdout_lines": 12
+    },
+    {
+      "name": "06_search_image_dog",
+      "command": "python main.py search_image \"a dog riding in a boat\" --top-k 5",
+      "exit_code": 0,
+      "seconds": 9.66,
+      "stdout_lines": 12
+    },
+    {
+      "name": "07_search_image_food",
+      "command": "python main.py search_image \"a lunch box with broccoli\" --top-k 5",
+      "exit_code": 0,
+      "seconds": 9.68,
+      "stdout_lines": 12
+    },
+    {
+      "name": "08_add_paper_dry_run",
+      "command": "python main.py add_paper data\\papers\\1706.03762_Attention_Is_All_You_Need.pdf --topics CV,NLP,Multimodal,Generative,RL,Embodied --dry-run",
+      "exit_code": 0,
+      "seconds": 9.5,
+      "stdout_lines": 5
+    },
+    {
+      "name": "09_add_paper_copy",
+      "command": "python main.py add_paper data\\papers\\1706.03762_Attention_Is_All_You_Need.pdf --topics CV,NLP,Multimodal,Generative,RL,Embodied --output-dir .\\data\\single_test --copy",
+      "exit_code": 0,
+      "seconds": 9.32,
+      "stdout_lines": 5
+    },
+    {
+      "name": "10_organize_papers_dry_run",
+      "command": "python main.py organize_papers .\\data\\papers --topics CV,NLP,Multimodal,Generative,RL,Embodied --dry-run",
+      "exit_code": 0,
+      "seconds": 21.63,
+      "stdout_lines": 59
+    },
+    {
+      "name": "11_organize_papers_copy",
+      "command": "python main.py organize_papers .\\data\\papers --topics CV,NLP,Multimodal,Generative,RL,Embodied --output-dir .\\data\\organized --copy",
+      "exit_code": 0,
+      "seconds": 21.97,
+      "stdout_lines": 59
+    },
+    {
+      "name": "12_unit_tests",
+      "command": "python -m unittest discover -s tests -v",
+      "exit_code": 0,
+      "seconds": 7.3,
+      "stdout_lines": 11
+    }
+  ]
+}

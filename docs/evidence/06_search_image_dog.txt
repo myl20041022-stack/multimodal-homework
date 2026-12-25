@@ -1,0 +1,12 @@
+[search_image] Query: 'a dog riding in a boat' (top 5 result(s))
+
+1. 000000000400.jpg  [score=0.3558]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000400.jpg
+2. 000000000404.jpg  [score=0.2410]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000404.jpg
+3. 000000000042.jpg  [score=0.2388]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000042.jpg
+4. 000000000307.jpg  [score=0.2320]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000307.jpg
+5. 000000000490.jpg  [score=0.2236]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000490.jpg

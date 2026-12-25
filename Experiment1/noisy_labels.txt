@@ -1,0 +1,53 @@
+实验一  噪声标签图像清单（共 50 张）
+格式：序号. 文件名 -> 真实类别（原错误标注）
+
+1. n02490219_6536.JPEG -> marmoset（原标注：ground beetle, carabid beetle）
+2. n01773157_1520.JPEG -> black and gold garden spider, Argiope aurantia（原标注：container ship, containership, container vessel）
+3. n01818515_8964.JPEG -> macaw（原标注：harvestman, daddy longlegs, Phalangium opilio）
+4. n03763968_12741.JPEG -> military uniform（原标注：black and gold garden spider, Argiope aurantia）
+5. n01796340_20055.JPEG -> ptarmigan（原标注：container ship, containership, container vessel）
+6. n03218198_598.JPEG -> dogsled, dog sled, dog sleigh（原标注：container ship, containership, container vessel）
+7. n07754684_18594.JPEG -> jackfruit, jak, jack（原标注：container ship, containership, container vessel）
+8. n02112137_18078.JPEG -> chow, chow chow（原标注：black and gold garden spider, Argiope aurantia）
+9. n07584110_7415.JPEG -> consomme（原标注：container ship, containership, container vessel）
+10. n02111277_6971.JPEG -> Newfoundland, Newfoundland dog（原标注：organ, pipe organ）
+11. n07584110_3022.JPEG -> consomme（原标注：black and gold garden spider, Argiope aurantia）
+12. n02106030_7554.JPEG -> collie（原标注：stingray）
+13. n02328150_15419.JPEG -> Angora, Angora rabbit（原标注：chiton, coat-of-mail shell, sea cradle, polyplacophore）
+14. n04505470_1694.JPEG -> typewriter keyboard（原标注：black and gold garden spider, Argiope aurantia）
+15. n02105641_12123.JPEG -> Old English sheepdog, bobtail（原标注：European fire salamander, Salamandra salamandra）
+16. n03633091_5578.JPEG -> ladle（原标注：Angora, Angora rabbit）
+17. n03854065_64701.JPEG -> organ, pipe organ（原标注：wok）
+18. n01498041_7801.JPEG -> stingray（原标注：Ibizan hound, Ibizan Podenco）
+19. n04596742_11751.JPEG -> wok（原标注：harvestman, daddy longlegs, Phalangium opilio）
+20. n02397096_923.JPEG -> warthog（原标注：container ship, containership, container vessel）
+21. n07754684_33567.JPEG -> jackfruit, jak, jack（原标注：European fire salamander, Salamandra salamandra）
+22. n04372370_15845.JPEG -> switch, electric switch, electrical switch（原标注：ground beetle, carabid beetle）
+23. n01774384_3946.JPEG -> black widow, Latrodectus mactans（原标注：scale, weighing machine）
+24. n03444034_5021.JPEG -> go-kart（原标注：stingray）
+25. n01843383_6585.JPEG -> toucan（原标注：ptarmigan）
+26. n03930630_19004.JPEG -> pickup, pickup truck（原标注：Old English sheepdog, bobtail）
+27. n02167151_11226.JPEG -> ground beetle, carabid beetle（原标注：barn）
+28. n04141076_42764.JPEG -> sax, saxophone（原标注：ptarmigan）
+29. n03444034_8415.JPEG -> go-kart（原标注：Ibizan hound, Ibizan Podenco）
+30. n03325584_10680.JPEG -> feather boa, boa（原标注：ptarmigan）
+31. n07753275_1559.JPEG -> pineapple, ananas（原标注：swing）
+32. n07880968_6174.JPEG -> burrito（原标注：black and gold garden spider, Argiope aurantia）
+33. n04141076_42138.JPEG -> sax, saxophone（原标注：Blenheim spaniel）
+34. n03095699_26813.JPEG -> container ship, containership, container vessel（原标注：chiton, coat-of-mail shell, sea cradle, polyplacophore）
+35. n01753488_6703.JPEG -> horned viper, cerastes, sand viper, horned asp, Cerastes cornutus（原标注：Newfoundland, Newfoundland dog）
+36. n02951358_11450.JPEG -> canoe（原标注：marmoset）
+37. n01753488_7741.JPEG -> horned viper, cerastes, sand viper, horned asp, Cerastes cornutus（原标注：Ibizan hound, Ibizan Podenco）
+38. n03208938_5977.JPEG -> disk brake, disc brake（原标注：castle）
+39. n04548362_37677.JPEG -> wallet, billfold, notecase, pocketbook（原标注：bolete）
+40. n02497673_3518.JPEG -> Madagascar cat, ring-tailed lemur, Lemur catta（原标注：Blenheim spaniel）
+41. n02965783_3501.JPEG -> car mirror（原标注：black widow, Latrodectus mactans）
+42. n04201297_5915.JPEG -> shoji（原标注：amphibian, amphibious vehicle）
+43. n02486261_7715.JPEG -> patas, hussar monkey, Erythrocebus patas（原标注：parachute, chute）
+44. n03759954_18744.JPEG -> microphone, mike（原标注：English springer, English springer spaniel）
+45. n04398044_6461.JPEG -> teapot（原标注：black widow, Latrodectus mactans）
+46. n04493381_7677.JPEG -> tub, vat（原标注：black and gold garden spider, Argiope aurantia）
+47. n04371774_5827.JPEG -> swing（原标注：English springer, English springer spaniel）
+48. n04344873_14045.JPEG -> studio couch, day bed（原标注：siamang, Hylobates syndactylus, Symphalangus syndactylus）
+49. n04200800_13215.JPEG -> shoe shop, shoe-shop, shoe store（原标注：black and gold garden spider, Argiope aurantia）
+50. n04201297_759.JPEG -> shoji（原标注：warthog）

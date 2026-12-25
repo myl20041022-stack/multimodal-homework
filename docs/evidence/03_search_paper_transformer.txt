@@ -1,0 +1,22 @@
+[search_paper] Query: 'What is the core architecture of Transformer?' (top 5 result(s))
+
+1. 1706.03762_Attention_Is_All_You_Need.pdf  [score=0.4750, page=3]
+   Path   : D:\local-multimodal-ai-agent\data\papers\1706.03762_Attention_Is_All_You_Need.pdf
+   Snippet: Figure 1: The Transformer - model architecture. The Transformer follows this overall architecture using stacked self-attention and point-wise, fully connected layers for both the encoder and decoder, shown in the left...
+
+2. 1810.04805_BERT_Pre_training_of_Deep_Bidirectional_Transformers_for_Language_Understanding.pdf  [score=0.4659, page=3]
+   Path   : D:\local-multimodal-ai-agent\data\papers\1810.04805_BERT_Pre_training_of_Deep_Bidirectional_Transformers_for_Language_Understanding.pdf
+   Snippet: al Transformer en- coder based on the original implementation de- scribed in Vaswani et al. (2017) and released in the tensor2tensor library.1 Because the use of Transformers has become common and our im- plementation...
+
+3. 2010.11929_An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Scale.pdf  [score=0.4658, page=16]
+   Path   : D:\local-multimodal-ai-agent\data\papers\2010.11929_An_Image_is_Worth_16x16_Words_Transformers_for_Image_Recognition_at_Scale.pdf
+   Snippet: are clearly visible up until 64 layers. However, diminishing returns are already visible after 16 layers. Interestingly, scaling the width of the net- work seems to result in the smallest changes. Decreasing the patch...
+
+4. 2212.09748_Scalable_Diffusion_Models_with_Transformers.pdf  [score=0.4508, page=3]
+   Path   : D:\local-multimodal-ai-agent\data\papers\2212.09748_Scalable_Diffusion_Models_with_Transformers.pdf
+   Snippet: y analysis in this pa- per is through the lens of theoretical Gﬂops. This brings us in-line with the architecture design literature where Gﬂops are widely-used to gauge complexity. In practice, the golden complexity m...
+
+5. 2005.12872_End_to_End_Object_Detection_with_Transformers.pdf  [score=0.4503, page=25]
+   Path   : D:\local-multimodal-ai-agent\data\papers\2005.12872_End_to_End_Object_Detection_with_Transformers.pdf
+   Snippet: note that for clarity, this code uses learnt positional encodings in the encoder instead of ﬁxed, and positional encodings are added to the input only instead of at each transformer layer. Making these changes require...
+

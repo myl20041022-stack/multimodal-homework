@@ -1,0 +1,12 @@
+[search_image] Query: 'a lunch box with broccoli' (top 5 result(s))
+
+1. 000000000009.jpg  [score=0.3188]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000009.jpg
+2. 000000000370.jpg  [score=0.2824]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000370.jpg
+3. 000000000042.jpg  [score=0.2273]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000042.jpg
+4. 000000000321.jpg  [score=0.2189]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000321.jpg
+5. 000000000110.jpg  [score=0.2160]
+   Path: D:\local-multimodal-ai-agent\data\coco128\images\train2017\000000000110.jpg

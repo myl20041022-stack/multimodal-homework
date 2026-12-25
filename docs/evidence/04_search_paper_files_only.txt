@@ -1,0 +1,5 @@
+D:\local-multimodal-ai-agent\data\papers\1506.02640_You_Only_Look_Once_Unified_Real_Time_Object_Detection.pdf
+D:\local-multimodal-ai-agent\data\papers\2304.07193_DINOv2_Learning_Robust_Visual_Features_without_Supervision.pdf
+D:\local-multimodal-ai-agent\data\papers\2311.06242_Florence_2_Advancing_a_Unified_Representation_for_a_Variety_of_Vision_Tasks.pdf
+D:\local-multimodal-ai-agent\data\papers\2502.14786_SigLIP_2_Multilingual_Vision_Language_Encoders_with_Improved_Semantic_Understand.pdf
+D:\local-multimodal-ai-agent\data\papers\2304.02643_Segment_Anything.pdf

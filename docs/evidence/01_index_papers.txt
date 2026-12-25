@@ -1,0 +1,6 @@
+[index_papers] Directory      : D:\local-multimodal-ai-agent\data\papers
+[index_papers] PDFs found     : 50
+[index_papers] Indexed files  : 50
+[index_papers] Indexed chunks : 4793
+[index_papers] Skipped files  : 0
+[index_papers] Total DB chunks: 4793

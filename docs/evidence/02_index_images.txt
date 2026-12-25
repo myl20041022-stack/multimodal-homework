@@ -1,0 +1,5 @@
+[index_images] Directory       : D:\local-multimodal-ai-agent\data\coco128\images\train2017
+[index_images] Images found    : 128
+[index_images] Indexed images  : 128
+[index_images] Skipped images  : 0
+[index_images] Total DB images : 128

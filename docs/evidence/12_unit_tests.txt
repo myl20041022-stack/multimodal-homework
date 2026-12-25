@@ -1,0 +1,11 @@
+test_add_paper_copy_and_dry_run_keep_source (test_agent.TestLocalMultimodalAgent.test_add_paper_copy_and_dry_run_keep_source) ... ok
+test_batch_copy_preserves_source_and_handles_collisions (test_agent.TestLocalMultimodalAgent.test_batch_copy_preserves_source_and_handles_collisions) ... ok
+test_empty_and_invalid_inputs_are_reported (test_agent.TestLocalMultimodalAgent.test_empty_and_invalid_inputs_are_reported) ... ok
+test_full_cli_workflow (test_agent.TestLocalMultimodalAgent.test_full_cli_workflow) ... ok
+test_pdf_pages_chunk_overlap_and_abstract_extraction (test_agent.TestLocalMultimodalAgent.test_pdf_pages_chunk_overlap_and_abstract_extraction) ... ok
+test_search_expands_window_for_dominant_paper (test_agent.TestLocalMultimodalAgent.test_search_expands_window_for_dominant_paper) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 7.143s
+
+OK
